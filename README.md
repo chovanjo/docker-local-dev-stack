@@ -9,7 +9,6 @@ A collection of Docker Compose setups for local development environments.
 | [postgres](./postgres) | PostgreSQL 16 + pgAdmin | 5432, 5050 |
 | [elasticsearch](./elasticsearch) | Elasticsearch + Kibana + APM Server | 9200, 5601, 8200 |
 | [wordpress](./wordpress) | WordPress + MySQL | 8080 |
-| [cordova](./cordova) | Cordova 12 + Android SDK build environment | — |
 
 ## Usage
 
@@ -28,11 +27,6 @@ docker compose up -d
 ```bash
 cd wordpress
 docker compose up -d
-```
-
-```bash
-cd cordova
-docker build -t my-cordova .
 ```
 
 ## Requirements
